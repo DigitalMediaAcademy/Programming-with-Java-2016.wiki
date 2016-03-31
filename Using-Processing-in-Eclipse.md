@@ -1,4 +1,5 @@
-In order to use the Processing library to create our graphics while coding in eclipse, we need to do a couple things. The first thing we need to do is import the Processing core as a library for our project, and the second is set up our client class to take into consideration some or the processes (pun intended) that the Processing IDE does for us in the background.
+
+In order to use the Processing library to create our graphics while coding in eclipse, we need to do a couple things. The first thing we need to do is import the Processing core as a library for our project, and the second is set up our client class to take into consideration some or the processes (pun intended) that the Processing IDE does for us in the background. This guide is written for Processing 3+, and is written for the perspective of someone who has already downloaded [Eclipse](http://www.eclipse.org/), but may have never used it before.
 
 ### Create a new Project
 
@@ -49,5 +50,19 @@ Click Finish. If you look at the Package Explorer, you'll notice that there is a
 
 ![A new file in our project!](https://lh3.googleusercontent.com/vI2NXJ8QcKdKB4tWRgKouCwKh5SatSCsleNhGFTB60cfoc-N61J6_zTTQKoIz79YFsbxeNqHO0tDael2HFpRYT6yJVJqW21DcaN6t9yxJUwGU_NANCrHe2bJ6cOsTqyCF8PpjiI1)
 
+Now that we have the file in our project, we need to tell eclipse that this file is part of the code base that is used to build, or compile and run, this project. Do this by right clicking on the core.jar, going to *Build Path*, and then *Add to Build Path*
 
+![Adding the core.jar to the build path](https://lh5.googleusercontent.com/q5FntSptm_LieD4BR5gha47DE9FFKe1bgtUq1bYEu-b-8zC62PZYD6KM5gWI05rMkQfunu-3o6mXeBZl3tpjtgZw8cwP2Nx8FiuOqWjhFD7UeYZLekFsmEA3Tu04tgGDEU0OyUUk)
 
+You'll notice the project will expand to have a new section called 'Referenced Libraries', where there is a new core.jar file. You can expand this to see a hierarchy of it's contents, if you are really interested.
+
+![A successful add to build path](https://lh4.googleusercontent.com/QAx5CoiNskouGcckM2juqPkv4Ju3-eA7xTXs4n-bZOqapKQ5qhbSMalZckhU3z4mAVkmkYQTwEZFqbOGLQi75wltGoY6LE99m-dwzGenQiXOXkxJWbR64t4nVhsEdmJSE60nrNTa)
+
+We are finally ready to set up our client class (the class with our **main** function, where the program starts), to run the project like a Processing sketch. 
+
+###Setting up the Client Class
+
+A Processing window is a special type of Java program called a PApplet. This is technically a Java Class, which has its own main function (or method) and does all kinds of fancy stuff that we don't need to worry about to create a new window and draw graphics onto it. In order for us to make use of the PApplet class, we want our program to BE a PApplet. To make this happen, we use the keyword **extends** in our class declaration. This will allow our class to 'inherit' all the PApplet class' functions and variables Change the first line of code to be:
+```
+public class UsingProcessing extends PApplet{
+```
