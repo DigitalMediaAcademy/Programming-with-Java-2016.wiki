@@ -1,7 +1,7 @@
 
 In order to use the Processing library to create our graphics while coding in Eclipse, we need to do a couple things. The first thing we need to do is import the Processing core as a library for our project, and the second is to set up our client class to take into consideration some of the processes (pun intended) that the Processing IDE does for us in the background. 
 
-This guide is written for Processing 3+, and is written for the perspective of someone who has already downloaded [Eclipse](http://www.eclipse.org/), but may have never used it before.
+This guide is written for Processing 3+, with the intended audience of someone who has already downloaded [Eclipse](http://www.eclipse.org/), but may have never used it before.
 
 ### Create a new Project
 
