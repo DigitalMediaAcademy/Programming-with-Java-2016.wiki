@@ -62,7 +62,7 @@ We are finally ready to set up our client class (the class with our **main** fun
 
 ###Setting up the Client Class
 
-A Processing window is a special type of Java program called a PApplet. This is technically a Java Class, which has its own main function (or method) and does all kinds of fancy stuff that we don't need to worry about to create a new window and draw graphics onto it. In order for us to make use of the PApplet class, we want our program to BE a PApplet. To make this happen, we use the keyword **extends** in our class declaration. This will allow our class to 'inherit' all the PApplet class' functions and variables Change the first line of code to be:
+A Processing window is a special type of Java program called a PApplet. This is technically a Java Class, which has its own main function (or method) and does all kinds of fancy stuff that we don't need to worry about to create a new window and draw graphics onto it. In order for us to make use of the PApplet class, we want our program to BE a PApplet. To make this happen, we use the keyword **extends** in our class declaration. This will allow our class to 'inherit' all the PApplet class' functions and variables. Change the first line of code to be:
 ```
 public class UsingProcessing extends PApplet{
 ```
