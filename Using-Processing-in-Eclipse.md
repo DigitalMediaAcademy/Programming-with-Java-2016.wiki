@@ -1,7 +1,7 @@
 
 In order to use the Processing library to create our graphics while coding in Eclipse, we need to do a couple things. The first thing we need to do is import the Processing core as a library for our project, and the second is to set up our client class to take into consideration some of the processes (pun intended) that the Processing IDE does for us in the background. 
 
-This guide is written for Processing 3+, with the intended audience of someone who has already downloaded [Eclipse](http://www.eclipse.org/), but may have never used it before.
+This guide is written for Processing 3+, with the intended audience of someone who has already downloaded [Eclipse](http://www.eclipse.org/), but may have never used it before. If you are experienced with Java and Eclipse, you can jump to the bottom for a quick summary of the steps involved.
 
 ### Create a new Project
 
@@ -46,13 +46,13 @@ Click next. On Windows, click "Browse..." and select the Processing jar files in
 
 ![Importing the Processing Core](https://lh3.googleusercontent.com/WNEgH6J2tmGGaJLPu7447zguphMPAs9VnPWNPWHTT_scwXQOOZbVMvduqLKZhpmhc4fO3ohTe9657QMsGhKHmIOFJp-ua4K4c6l_BiE4vjLto_Zo2wWgDRrDyvbdg1vDEqbVjjxM) 
 
-A .jar file is a compiled collection of Java code. The core.jar is the core of the Processing libraries, it has all the code that does the normal stuff that we are used to in Processing, like drawing shapes. Once we have it, we can make use of all the normal processing commands that are found on the [reference page](https://processing.org/reference/).
+A .jar file is a compiled collection of Java code. The core.jar is the core of the Processing libraries, it has all the code that does the stuff that we are used to doing in Processing, like drawing shapes. Once we have it, we can make use of all the normal Processing commands that are found on the [reference page](https://processing.org/reference/).
 
 Click Finish. If you look at the Package Explorer, you'll notice that there is a new file in our project, called 'core.jar'.
 
 ![A new file in our project!](https://lh3.googleusercontent.com/vI2NXJ8QcKdKB4tWRgKouCwKh5SatSCsleNhGFTB60cfoc-N61J6_zTTQKoIz79YFsbxeNqHO0tDael2HFpRYT6yJVJqW21DcaN6t9yxJUwGU_NANCrHe2bJ6cOsTqyCF8PpjiI1)
 
-Now that we have the file in our project, we need to tell eclipse that this file is part of the code base that is used to build, or compile and run, this project. Do this by right clicking on the core.jar, going to *Build Path*, and then *Add to Build Path*
+Now that we have the file in our project, we need to tell Eclipse that this file is part of the code base that is used to build, or compile and run, this project. Do this by right clicking on the core.jar, going to *Build Path*, and then *Add to Build Path*
 
 ![Adding the core.jar to the build path](https://lh5.googleusercontent.com/q5FntSptm_LieD4BR5gha47DE9FFKe1bgtUq1bYEu-b-8zC62PZYD6KM5gWI05rMkQfunu-3o6mXeBZl3tpjtgZw8cwP2Nx8FiuOqWjhFD7UeYZLekFsmEA3Tu04tgGDEU0OyUUk)
 
@@ -68,15 +68,15 @@ A Processing window is a special type of Java program called a PApplet. This is 
 ```
 public class UsingProcessing extends PApplet{
 ```
-You'll notice this will give you an error. The occurs because, although we have included the core.jar to our project, we still have to link to library in the code. We do this by using an import statement, at the top of the Java file. Anytime we are going to reference a function, variable, outside of the Java file we are writing in, we need to tell Java where it is by *importing* it. Eclipse will help you by suggesting to do this. Hover over the error (where it's underlined in red) and choose from the options "Import 'PApplet' (processing.core)".
+You'll notice this will give you an error. This occurs because, although we have included the core.jar to our project, we still have to link to the library in the code. We do this by using an import statement, at the top of the Java file. Anytime we are going to reference a function, variable, or class outside of the Java file we are writing in, we need to tell Java where it is by *importing* it. Eclipse will help you by suggesting to do this. Hover over the error (where it's underlined in red) and choose from the options "Import 'PApplet' (processing.core)".
 
 ![Import PApplet](https://lh5.googleusercontent.com/NkrxHJiG3i3WMWyggiv3jPwiPPYOS8u21MTUBCWL-XD1v3eXGuMoBmjmS4bi5GCmoEoy0w-XRUUfeIKF3FPHfNjTQoi1KEBHrlawCOSHmYNNqISeMk2V0CdnsxI9anvahphuqmSm)
 
-This will auto add a new line of code the the top of the file: `import processing.core.PApplet;` You can also add type this yourself if you choose. This will allow Java to see all the public parts of the PApplet class.
+This will auto add a new line of code to the top of the file: `import processing.core.PApplet;` You can also type this in yourself if you choose. This will allow Java to see all the public parts of the PApplet class.
 
 The next step is to simply start a PApplet application, and tell it to use *this* class, `UsingProcessing`, as the program to run. This is done by calling PApplet's main method and giving it the name of this class as a parameter.
 
-Add the following line to the main function (method), and if the TODO comment is still there, you can delete it.
+Add the following line to the main function (method), and if the TODO comment is still there, you can delete/replace it.
 ```
 PApplet.main("UsingProcessing");
 ```
@@ -93,11 +93,11 @@ public class UsingProcessing extends PApplet{
 
 }
 ```
-At this point, you can run the program. If Eclipse asks, choose the run the program as a **Java Application**. Processing no longer extends the Applet class, so you can't run it as an application! 
+At this point, you can run the program. If Eclipse asks, choose to run the program as a **Java Application**. Processing no longer extends the Applet class, so you can't run it as an Applet! 
 
-This will run a PApplet as it if you had run an empty sketch. You will get a new 100x100 window open with a blank canvas!
+This will run a PApplet as if you had run an empty sketch. You will get a new 100x100 window open with a blank canvas!
 
-Now we are ready to add the final touches to be ready to program like we were before. After main(), add three new functions: `settings()`, `setup()`, and `draw()`. Just like we did in Processing, but you will also need to include the `public` declaration before the `void` declaration. Now we have this:
+Now we are ready to add the final touches to be ready to program like we were before. After main(), add three new functions: `settings()`, `setup()`, and `draw()`. It's just like we did in Processing, but you will also need to include the `public` declaration before the `void` declaration. Now we have this:
 ```
 import processing.core.PApplet;
 
@@ -147,5 +147,16 @@ public class UsingProcessing extends PApplet{
 
 }
 ```
-We did it! We have a Processing application running from Eclipse, and now we can take advantage of all the powerful tools that Eclipse has to offer.
+We did it! We have a Processing application running from Eclipse, and now we can take advantage of all the powerful tools that Eclipse has to offer. From here, you can develop your processing sketch to your heart's content.
+
+### TL:DR
+
+The quick break down of what we did here:
+1 Create a new Java Project
+2 Import the Processing core.jar from where your Processing is installed. Add it to the build path.
+3 Create a new class, and extend PApplet. Import the PApplet from `processing.core.PApplet`
+4 In `main()`, call `PApplet.main("YouClassName");`
+5 Add a `public void settings()`, `public void setup()`, and `public void draw()`. 
+6 Use the `size()` call inside of `settings()`, and other than that, use `setup()` and `draw()` like normal!
+
 ![It runs!](https://lh4.googleusercontent.com/Pvh6AMgApjVED0T67EwRo1cLXfgYv1Zf7RzXzJby3Y0ZZyztDTby-DvM_cmsoQ4x0rN_41CSiQuQRg-spcS3SEOa6kkwcD7S6BXs4f9QBVaBCbcBoLXmQ6CA9MMuIEs-e0E_FUmF)
