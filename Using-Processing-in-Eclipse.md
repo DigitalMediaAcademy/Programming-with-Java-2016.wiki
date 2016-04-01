@@ -68,3 +68,84 @@ A Processing window is a special type of Java program called a PApplet. This is 
 ```
 public class UsingProcessing extends PApplet{
 ```
+You'll notice this will give you an error. The occurs because, although we have included the core.jar to our project, we still have to link to library in the code. We do this by using an import statement, at the top of the Java file. Anytime we are going to reference a function, variable, outside of the Java file we are writing in, we need to tell Java where it is by *importing* it. Eclipse will help you by suggesting to do this. Hover over the error (where it's underlined in red) and choose from the options "Import 'PApplet' (processing.core)".
+
+![Import PApplet](https://lh5.googleusercontent.com/NkrxHJiG3i3WMWyggiv3jPwiPPYOS8u21MTUBCWL-XD1v3eXGuMoBmjmS4bi5GCmoEoy0w-XRUUfeIKF3FPHfNjTQoi1KEBHrlawCOSHmYNNqISeMk2V0CdnsxI9anvahphuqmSm)
+
+This will auto add a new line of code the the top of the file: `import processing.core.PApplet;` You can also add type this yourself if you choose. This will allow Java to see all the public parts of the PApplet class.
+
+The next step is to simply start a PApplet application, and tell it to use *this* class, `UsingProcessing`, as the program to run. This is done by calling PApplet's main method and giving it the name of this class as a parameter.
+
+Add the following line to the main function (method), and if the TODO comment is still there, you can delete it.
+```
+PApplet.main("UsingProcessing");
+```
+Your entire Java file should now look like:
+```
+import processing.core.PApplet;
+
+public class UsingProcessing extends PApplet{
+
+	public static void main(String[] args) {
+		PApplet.main("UsingProcessing");
+
+	}
+
+}
+```
+At this point, you can run the program. If Eclipse asks, choose the run the program as a **Java Application**. Processing no longer extends the Applet class, so you can't run it as an application! 
+
+This will run a PApplet as it if you had run an empty sketch. You will get a new 100x100 window open with a blank canvas!
+
+Now we are ready to add the final touches to be ready to program like we were before. After main(), add three new functions: `settings()`, `setup()`, and `draw()`. Just like we did in Processing, but you will also need to include the `public` declaration before the `void` declaration. Now we have this:
+```
+import processing.core.PApplet;
+
+public class UsingProcessing extends PApplet{
+
+	public static void main(String[] args) {
+		PApplet.main("UsingProcessing");
+	}
+	
+	public void settings(){
+		
+	}
+	
+	public void setup(){
+		
+	}
+	
+	public void draw(){
+		
+	}
+
+}
+```
+`setup()` and `draw()` should look familiar, and they work exactly the same way as they did in the Processing IDE. The only new concession we have to make is that when we use the `size()` function to set the size of the screen, we put that in `settings()`, and we put it first. `settings()` runs before anything else happens, so we can't use any other Processing functions in it, except to set the size of the screen. More information [here](https://processing.org/reference/settings_.html).
+
+Let's try it. Set a size in `settings()`, set a color in `setup()`, and draw some stuff in `draw()`. For example:
+```
+import processing.core.PApplet;
+
+public class UsingProcessing extends PApplet{
+
+	public static void main(String[] args) {
+		PApplet.main("UsingProcessing");
+	}
+	
+	public void settings(){
+		size(300,300);
+	}
+	
+	public void setup(){
+		fill(120,50,240);
+	}
+	
+	public void draw(){
+		ellipse(width/2,height/2,second(),second());
+	}
+
+}
+```
+We did it! We have a Processing application running from Eclipse, and now we can take advantage of all the powerful tools that Eclipse has to offer.
+![It runs!](https://lh4.googleusercontent.com/Pvh6AMgApjVED0T67EwRo1cLXfgYv1Zf7RzXzJby3Y0ZZyztDTby-DvM_cmsoQ4x0rN_41CSiQuQRg-spcS3SEOa6kkwcD7S6BXs4f9QBVaBCbcBoLXmQ6CA9MMuIEs-e0E_FUmF)
