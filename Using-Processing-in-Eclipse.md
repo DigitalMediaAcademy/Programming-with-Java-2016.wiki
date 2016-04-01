@@ -153,11 +153,11 @@ We did it! We have a Processing application running from Eclipse, and now we can
 
 The quick break down of what we did here:  
   
-    1 Create a new Java Project  
-    2 Import the Processing core.jar from where your Processing is installed. Add it to the build path.  
-    3 Create a new class, and extend PApplet. Import the PApplet from `processing.core.PApplet`  
-    4 In `main()`, call `PApplet.main("YouClassName");`  
-    5 Add a `public void settings()`, `public void setup()`, and `public void draw()`.   
-    6 Use the `size()` call inside of `settings()`, and other than that, use `setup()` and `draw()` like normal!  
+  1 Create a new Java Project  
+  2 Import the Processing core.jar from where your Processing is installed. Add it to the build path.  
+  3 Create a new class, and extend PApplet. Import the PApplet from `processing.core.PApplet`  
+  4 In `main()`, call `PApplet.main("YouClassName");`  
+  5 Add a `public void settings()`, `public void setup()`, and `public void draw()`.   
+  6 Use the `size()` call inside of `settings()`, and other than that, use `setup()` and `draw()` like normal!  
 
 ![It runs!](https://lh4.googleusercontent.com/Pvh6AMgApjVED0T67EwRo1cLXfgYv1Zf7RzXzJby3Y0ZZyztDTby-DvM_cmsoQ4x0rN_41CSiQuQRg-spcS3SEOa6kkwcD7S6BXs4f9QBVaBCbcBoLXmQ6CA9MMuIEs-e0E_FUmF)
