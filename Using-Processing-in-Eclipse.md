@@ -1,3 +1,10 @@
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Create a new Project](#)
+- [The idea of Libraries](#)
+- [Import the Processing Core](#)
+- [Setting up the Client Class](#)
+- [TL:DR](#)
 
 In order to use the Processing library to create our graphics while coding in Eclipse, we need to do a couple things. The first thing we need to do is import the Processing core as a library for our project, and the second is to set up our client class to take into consideration some of the processes (pun intended) that the Processing IDE does for us in the background. 
 
