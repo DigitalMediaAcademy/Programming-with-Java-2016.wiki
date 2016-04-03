@@ -65,7 +65,7 @@ We are finally ready to set up our client class (the class with our **main** fun
 ###Setting up the Client Class
 
 A Processing window is a special type of Java program called a PApplet. This is technically a Java Class, which has its own main function (or method) and does all kinds of fancy stuff that we don't need to worry about to create a new window and draw graphics onto it. In order for us to make use of the PApplet class, we want our program to BE a PApplet. To make this happen, we use the keyword **extends** in our class declaration. This will allow our class to 'inherit' all the PApplet class' functions and variables. Change the first line of code to be:
-```
+```java
 public class UsingProcessing extends PApplet{
 ```
 You'll notice this will give you an error. This occurs because, although we have included the core.jar to our project, we still have to link to the library in the code. We do this by using an import statement, at the top of the Java file. Anytime we are going to reference a function, variable, or class outside of the Java file we are writing in, we need to tell Java where it is by *importing* it. Eclipse will help you by suggesting to do this. Hover over the error (where it's underlined in red) and choose from the options "Import 'PApplet' (processing.core)".
@@ -77,11 +77,11 @@ This will auto add a new line of code to the top of the file: `import processing
 The next step is to simply start a PApplet application, and tell it to use *this* class, `UsingProcessing`, as the program to run. This is done by calling PApplet's main method and giving it the name of this class as a parameter.
 
 Add the following line to the main function (method), and if the TODO comment is still there, you can delete/replace it.
-```
+```java
 PApplet.main("UsingProcessing");
 ```
 Your entire Java file should now look like:
-```
+```java
 import processing.core.PApplet;
 
 public class UsingProcessing extends PApplet{
@@ -98,7 +98,7 @@ At this point, you can run the program. If Eclipse asks, choose to run the progr
 This will run a PApplet as if you had run an empty sketch. You will get a new 100x100 window open with a blank canvas!
 
 Now we are ready to add the final touches to be ready to program like we were before. After main(), add three new functions: `settings()`, `setup()`, and `draw()`. It's just like we did in Processing, but you will also need to include the `public` declaration before the `void` declaration. Now we have this:
-```
+```java
 import processing.core.PApplet;
 
 public class UsingProcessing extends PApplet{
@@ -124,7 +124,7 @@ public class UsingProcessing extends PApplet{
 `setup()` and `draw()` should look familiar, and they work exactly the same way as they did in the Processing IDE. The only new concession we have to make is that when we use the `size()` function to set the size of the screen, we put that in `settings()`, and we put it first. `settings()` runs before anything else happens, so we can't use any other Processing functions in it, except to set the size of the screen. More information [here](https://processing.org/reference/settings_.html).
 
 Let's try it. Set a size in `settings()`, set a color in `setup()`, and draw some stuff in `draw()`. For example:
-```
+```java
 import processing.core.PApplet;
 
 public class UsingProcessing extends PApplet{
