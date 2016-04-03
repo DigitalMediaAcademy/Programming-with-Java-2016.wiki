@@ -20,7 +20,7 @@ Let's name it '*UsingProcessing*'. You can choose to **include public static voi
 ![Creating a new Class](https://lh6.googleusercontent.com/g-96GDmlwXcrgt4RD1bnEtQ4Tnix5MNctJrhxAf5ssKOJxzO-nevUqAxrCfoX4r7GtTdT6qgWO_irn9uwncQcXqZdoAyPnZmfWH4JKaVgCMDp9f5sPnBfX1eHwDU_KTbUsiaZ5wK)
 
 We should now have a new class that probably looks like this:
-```
+```java
 public class UsingProcessing {
 
 	public static void main(String[] args) {
