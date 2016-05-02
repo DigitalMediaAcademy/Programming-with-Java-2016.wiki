@@ -94,7 +94,7 @@ public class UsingProcessing extends PApplet{
 }
 ```
 ***NOTE***: If your class is part of a package other than the default package, you must call PApplet's main using the package name as well, like this:
-```
+```java
 PApplet.main("packageName.ClassName");
 ```
 At this point, you can run the program. If Eclipse asks, choose to run the program as a **Java Application**. Processing no longer extends the Applet class, so you can't run it as an Applet! 
